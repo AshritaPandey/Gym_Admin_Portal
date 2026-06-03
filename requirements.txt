@@ -1,0 +1,8 @@
+streamlit
+mysql-connector-python
+pandas
+matplotlib
+qrcode
+opencv-python-headless
+numpy
+Pillow
